@@ -1,27 +1,40 @@
 # Hi, I'm Ibrahim Sheikh 👋
 
-👨‍💻 **Full-Stack MERN Developer** specializing in building performant web and mobile applications from scratch. 
+👨‍💻 **Full-Stack MERN Developer** based in Lahore, Pakistan, building performant, SEO-friendly web and mobile applications from scratch.
 
-I bridge the gap between frontend experiences and backend architecture—turning design systems into clean, optimized code, managing remote servers, and implementing complex third-party integrations.
+I bridge frontend experience and backend architecture: turning designs into clean, optimized code, integrating payments and third-party APIs, and deploying and monitoring services on Linux servers.
 
 ---
 
 ### 🚀 What I Do Daily
 
-* **Full-Stack Development:** Architecting frontends with **React/Next.js** and writing robust backends using **Node.js/Express** and **Firebase Cloud Functions**.
-* [cite_start]**Mobile Apps:** Building cross-platform mobile apps using **React Native (Expo & CLI)**[cite: 14, 23].
-* **Server Operations:** Managing remote Linux/Unix backend infrastructure via **SSH** and handling live process monitoring using **PM2**.
-* **Integrations:** Implementing global payment workflows (**Stripe, Tap**), automated transactional communication (**SendGrid**), and cloud asset streaming (**Cloudflare R2**).
+* **Full-Stack Development:** Building frontends with **React/Next.js** and backends with **Node.js/Express**, **MongoDB** and **Firebase Cloud Functions**.
+* **Mobile Apps:** Cross-platform apps with **React Native (Expo & CLI)**.
+* **SEO & Performance:** Server-side rendering and static generation with Next.js, metadata, Open Graph and page-speed optimization.
+* **Server Operations & CI/CD:** Linux servers over **SSH**, process monitoring with **PM2**, and CI/CD pipelines for automated deployments.
+* **Integrations:** Payments (**Stripe, Tap**), transactional email (**SendGrid**), and video storage and streaming (**Cloudflare R2**).
+
+---
+
+### 📌 Selected Work
+
+| Project | What it is |
+| --- | --- |
+| [Ecommotive](https://ecommotive.com) | Next.js marketing site with on-page SEO; 100 SEO score on PageSpeed Insights |
+| [MySendtiments](https://mysendtiments.com) | Landing page for a team-built mobile app (98 Performance on PageSpeed Insights) |
+| [Smart Attendance System](https://github.com/ibrahim-sheikh47/Smart-tracking-attendance) | React admin dashboard and React Native (Expo) QR attendance app on Firebase · [Write-up](https://lnkd.in/p/dWtixaYX) |
+| AI-Built POS System | Next.js admin dashboard and React Native staff app with Firebase, Bluetooth peripherals · [Write-up](https://lnkd.in/p/dz22STkW) |
+| My Wealth Translator | Next.js financial engine converting salary into real income, with Stripe payments · [Write-up](https://lnkd.in/p/dTq7VrYs) |
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-* [cite_start]**Frontend:** React, Next.js, Vite, React Native, JavaScript (ES6+), TypeScript [cite: 14, 57]
-* **Backend & Databases:** Node.js, Express.js, MongoDB, Firebase (Firestore, Functions, Auth), Cloudflare R2
-* **Server & Operations:** Unix/Linux, PM2, SSH, Git/GitHub
-* **Third-Party APIs:** Tap Payment Gateway, Stripe, SendGrid, Google Cloud Console, Google Calendar API
-* [cite_start]**Styling & Motion:** Tailwind CSS, Framer Motion, GSAP, Material UI [cite: 16, 61]
+* **Frontend:** React, Next.js, Vite, React Native, JavaScript (ES6+), TypeScript
+* **Backend & Databases:** Node.js, Express.js, MongoDB, Firebase (Firestore, Functions, Auth), Payload CMS, Cloudflare R2
+* **Server & Operations:** Linux, PM2, SSH, CI/CD, Git/GitHub, Vercel, Netlify
+* **Third-Party APIs:** Stripe, Tap Payment Gateway, SendGrid, Google Cloud Console, Google Calendar API
+* **Styling & Motion:** Tailwind CSS, Framer Motion, GSAP, Material UI
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -44,4 +57,4 @@ I bridge the gap between frontend experiences and backend architecture—turning
 
 ---
 
-[cite_start]⚡ *“Building with logic, optimizing for scale, and writing code that is straightforward and maintainable.”*
+ *"Building with logic, optimizing for scale, and writing code that is straightforward and maintainable."*
